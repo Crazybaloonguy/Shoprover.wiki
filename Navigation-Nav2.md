@@ -9,6 +9,21 @@
 
 Gestartet wird alles mit [`start.sh`](https://github.com/Crazybaloonguy/Shoprover/blob/main/start.sh) (siehe [Inbetriebnahme](Inbetriebnahme)).
 
+## Loop-Modus
+
+Branch `LoopingCheckpointsDemo` (17.12.2026, noch nicht in `main`). Der Node `controller_package/loop_node.py` schickt Checkpoints aus [`config/loop_points.yaml`](https://github.com/Crazybaloonguy/Shoprover/blob/LoopingCheckpointsDemo/config/loop_points.yaml) nacheinander als `NavigateToPose` an Nav2. Nach dem letzten Punkt beginnt er wieder beim ersten. Planer, Costmap und Collision Monitor wirken wie beim Folgen. Weil auch der `uwb_node` `NavigateToPose` schickt, darf nur einer von beiden laufen.
+
+| | |
+|---|---|
+| Punkte setzen | `loop.launch.py record:=true` (mit `clear:=true` neue Liste), in RViz „Publish Point“ klicken, jeder Klick wird gespeichert |
+| Fahren | `loop.launch.py` (endlos), `laps:=N`, `start_index:=N`, `points_file:=…` |
+| Pro Punkt | `name`, `x`, `y`, optional `yaw` (rad, sonst Blick zum nächsten Punkt) und `wait` (s) |
+| Fehler | erneuter Versuch nach `retry_delay` (3 s), nach `max_retries` (2) wird der Punkt übersprungen |
+| Beenden | `Strg+C` bricht das laufende Ziel ab, der Rover hält |
+| Topics | `/loop/checkpoints` (PoseArray), `/loop/current`, `/loop/status` (alle latched) |
+
+Getestet am 17.12.2026 gegen einen simulierten Nav2-Action-Server (Runden, Wiederholung, Aufzeichnen, Abbruch). **Noch nicht auf dem echten Rover.** Die [Web-Demo](Web-Demo) zeigt die Checkpoints nummeriert auf der Karte.
+
 ## Karten
 
 | Karte | Datum | Commit | Auflösung | Verwendung |

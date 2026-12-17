@@ -29,6 +29,13 @@ Zusätzlich für UWB: SPI ohne Kernel-Chip-Select (`dtoverlay=spi0-0cs`), Benutz
    ros2 launch uwb_package uwb.launch.py            # oder follow_mode:=hybrid
    ```
 
+**Alternativ statt Schritt 5–6: Loop-Modus.** Der Rover fährt feste Checkpoints immer wieder ab (z. B. für Demos ohne Person). Nicht zusammen mit `uwb.launch.py` starten.
+```bash
+ros2 launch controller_package loop.launch.py record:=true clear:=true   # in RViz mit "Publish Point" Punkte klicken, dann Strg+C
+ros2 launch controller_package loop.launch.py                           # Loop fahren (laps:=3 für 3 Runden)
+```
+Details: [Navigation (Nav2) → Loop-Modus](Navigation-Nav2#loop-modus).
+
 ## Schnellchecks
 
 | Prüfung | Befehl | Erwartung |

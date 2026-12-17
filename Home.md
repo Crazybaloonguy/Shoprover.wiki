@@ -12,7 +12,7 @@ Das Wiki hat drei Bereiche:
 
 | Bereich | Frage, die er beantwortet | Seiten |
 |---|---|---|
-| **Projekt & Technik** | *Wie ist der Shoprover aufgebaut und wie bringe ich ihn zum Laufen?* | [Projektübersicht](Projektuebersicht) · [Systemarchitektur](Systemarchitektur) · [Hardware](Hardware) · [Antrieb (Hoverboard)](Antrieb-Hoverboard) · [UWB-Personenverfolgung](UWB-Personenverfolgung) · [Navigation (Nav2)](Navigation-Nav2) · [Software & Repository](Software-und-Repository) · [Inbetriebnahme](Inbetriebnahme) · [Bekannte Probleme](Bekannte-Probleme) |
+| **Projekt & Technik** | *Wie ist der Shoprover aufgebaut und wie bringe ich ihn zum Laufen?* | [Projektübersicht](Projektuebersicht) · [Systemarchitektur](Systemarchitektur) · [Hardware](Hardware) · [Antrieb (Hoverboard)](Antrieb-Hoverboard) · [UWB-Personenverfolgung](UWB-Personenverfolgung) · [Navigation (Nav2)](Navigation-Nav2) · [Software & Repository](Software-und-Repository) · [Inbetriebnahme](Inbetriebnahme) · [Web-Demo](Web-Demo) · [Bekannte Probleme](Bekannte-Probleme) |
 | **Chronik** | *Was wurde wann im Code gemacht?* (aus der Git-Historie) | [Chronik (Überblick)](Chronik) · [Oktober 2026](Chronik-2026-10) · [November 2026](Chronik-2026-11) · [Dezember 2026](Chronik-2026-12) |
 | **Logbuch** | *Was ist außerhalb des Repos passiert?* (Treffen, Tests, Einkäufe, Aufbau, Entscheidungen) | [Logbuch](Logbuch) · [Entscheidungen](Entscheidungen) · [Vorlagen](Vorlagen) |
 

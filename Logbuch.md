@@ -28,6 +28,8 @@ Kleinigkeiten ohne eigene Seite (z. B. „Akku geladen, 2 h gefahren“) dürfen
 
 | Datum | Typ | Titel | Wer | Seite |
 |---|---|---|---|---|
+| 17.12.2026 | 📝 Sonstiges | Loop-Modus (`loop_node`, Branch `LoopingCheckpointsDemo`): Rover fährt Checkpoints endlos ab, in der Simulation getestet, Test am Rover offen → [Navigation-Nav2](Navigation-Nav2#loop-modus) | Alexej Betz | – |
+| 17.12.2026 | 🏁 Meilenstein | Web-Demo (`DockerDemoRover/`) für Präsentationen erstellt, in der Simulation getestet → [Web-Demo](Web-Demo) | Alexej Betz | [Web-Demo](Web-Demo) |
 | 17.12.2026 | 🔧 Aufbau | Bestätigt: Rahmen (`3dModels/Shoprover/`) gebaut, UWB-Gehäuse (`3dModels/UWB/`) gedruckt und montiert. Rahmen gemessen: 1,00 m × 0,66 m. Genaues Baudatum nachtragen. | Alexej Betz | – |
 | 17.12.2026 | 🗣️ Treffen | Entschieden: keine Ultraschallsensoren ([E-09](Entscheidungen)) | Alexej Betz | – |
 | 17.12.2026 | 📝 Sonstiges | Wiki angelegt: Struktur, Technik-Seiten, Chronik aus der Git-Historie bis `bca1d33` | Alexej Betz | – |
