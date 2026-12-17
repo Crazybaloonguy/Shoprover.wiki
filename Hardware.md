@@ -11,7 +11,6 @@
 | 1 | Raspberry Pi Pico 2 W | UWB-Tag bei der Person | vorhanden |
 | 4 | Qorvo DWM3000EVB (UWB) | 3 Anker am Rover + 1 Tag | vorhanden (laut Teileliste) |
 | 1 | RPLIDAR (A1) | Hinderniserkennung, Lokalisierung | vorhanden |
-| 6 | Ultraschallsensoren | Bereich hinter den Rädern, den der LiDAR nicht sieht | vorhanden, **noch nicht integriert** |
 | 1 | Wagen eines Overhead-Projektors | Stützräder | vorhanden |
 | – | Holzplatten (OBI) | Aufbau | offen (Einkaufsliste) |
 | – | E-Bike-Akku, Spannungsregler | Stromversorgung | geplant laut README |
@@ -21,7 +20,7 @@
 
 | Größe | Wert | Wo festgelegt |
 |---|---|---|
-| Footprint (Nav2) | 1,02 m × 0,62 m (±0,51 / ±0,31 m) | `config/nav2_*.yaml` |
+| Footprint (Nav2) | 1 m × 0,66 m  | `config/nav2_*.yaml` |
 | Radabstand | 0,63 m (nachmessen!) | `hoverboard_controllers.yaml` im Submodul |
 | Radradius | 0,125 m | `hoverboard_controllers.yaml` |
 | `base_link` | Radachsenmitte, ca. 9 cm über Boden | uwb_package README |

@@ -10,7 +10,6 @@ Wichtige technische und organisatorische Entscheidungen, jeweils mit **Warum**. 
 
 | Nr. | Datum | Entscheidung | Status |
 |---|---|---|---|
-| E-09 | 15.12.2026 | Nav2-Controller: RPP oder MPPI? | 🔄 offen |
 | E-08 | 14.12.2026 | Following Server als Alternative zu `NavigateToPose` (`hybrid`) | ✅ umgesetzt |
 | E-07 | 14.12.2026 | Eigener schlanker Nav2-Launch in einem Container | ✅ umgesetzt |
 | E-06 | 07.12.2026 | Nav2-Ziel 1 m **vor** den Tag legen | ✅ umgesetzt |
@@ -22,11 +21,6 @@ Wichtige technische und organisatorische Entscheidungen, jeweils mit **Warum**. 
 
 ---
 
-### E-09 – Nav2-Controller: Regulated Pure Pursuit oder MPPI? *(rekonstruiert)*
-- **Datum:** 15.12.2026 · **Status:** offen
-- **Kontext:** `start.sh` nutzt `nav2_amcl_new.yaml` mit Regulated Pure Pursuit. Am 15.12. entstanden `nav2_mppi.yaml` (MPPI, Footprint-Prüfung) und `nav2_lattice.yaml` (MPPI + SmacPlannerLattice für Türen und enge Gänge).
-- **Entscheidung:** noch offen – Ergebnisse der Fahrtests eintragen.
-- **Commits:** [`c805d83`](https://github.com/Crazybaloonguy/Shoprover/commit/c805d83), [`ef33c7f`](https://github.com/Crazybaloonguy/Shoprover/commit/ef33c7f), [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33)
 
 ### E-08 – Following Server als Alternative *(rekonstruiert)*
 - **Datum:** 14.12.2026 · **Status:** umgesetzt (Standard bleibt `navigate`)

@@ -22,7 +22,7 @@ Wie das Wiki gepflegt wird (neue Commits nachtragen, Logbuch-Einträge anlegen):
 
 ## Aktueller Stand (Dezember 2026)
 
-- **Antrieb:** Hoverboard mit FOC-Firmware, angesteuert über `hoverboard_ros2_control` (diff_drive_controller) direkt vom Raspberry Pi über UART. Fahren per PS4-Controller funktioniert.
+- **Antrieb:** Hoverboard mit FOC-Firmware, angesteuert über `hoverboard_ros2_control` (diff_drive_controller) direkt vom Raspberry Pi über UART. Fahren per Controller funktioniert.
 - **Lokalisierung:** Karte `semcon` mit SLAM Toolbox erstellt, Nav2 mit AMCL lokalisiert den Rover darin.
 - **Personenverfolgung:** 3 UWB-Anker am Rover messen den Abstand zum Tag (Pico 2 W). Position per Least Squares + Hampel- und Kalman-Filter; Ziel geht an Nav2 (`follow_tag.xml`) oder an den Nav2 Following Server (`follow_mode:=hybrid`).
 - **In Arbeit:** Tuning des Nav2-Controllers (Regulated Pure Pursuit → Versuche mit MPPI und SmacPlannerLattice, 15.12.2026).

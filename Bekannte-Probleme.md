@@ -5,7 +5,7 @@ Aus Code und Historie abgeleitet (Stand 15.12.2026). Erledigte Punkte mit Datum 
 | # | Bereich | Problem / offener Punkt | Seit | Status |
 |---|---|---|---|---|
 | P-01 | Antrieb | Der UWB-Commit [`b2aa7bc`](https://github.com/Crazybaloonguy/Shoprover/commit/b2aa7bc) (14.12.) hat den Submodul-Zeiger von `hoverboard_ros2_control` von `25b0478` auf `11a170a` zurückgesetzt. Damit fehlt die Änderung „Adjust publish rate and add joint state broadcaster“. Wahrscheinlich versehentlich (Submodul lokal nicht aktualisiert vor dem Commit). Prüfen und ggf. `git submodule update --remote` + Commit. | 14.12.2026 | offen |
-| P-02 | Antrieb | Commit [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) „removed timeout hoverboard“ hat den Submodul-Zeiger auf einen älteren Stand (`d1f69df`) gesetzt. Klären, welcher Timeout gemeint war und ob CF4 (Stillstand bei Kommunikationsverlust) noch erfüllt ist. | 07.12.2026 | zu klären |
+| P-02 | Antrieb | ~~Commit [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) „removed timeout hoverboard“: unklar, welcher Timeout entfernt wurde und ob CF4 noch erfüllt ist.~~ **Geklärt 17.12.2026:** Entfernt wurde nur das automatische Abschalten nach 8 min Inaktivität (`INACTIVITY_TIMEOUT 0`). Der UART-Timeout (`SERIAL_TIMEOUT` ≈ 0,8 s) ist weiter aktiv, CF4 auf Firmware-Ebene also erfüllt. Gleichzeitig wurde `VLT_MODE` → `SPD_MODE` umgestellt. Der Submodul-Zeiger (→ `d1f69df`) wurde vermutlich nebenbei mitcommittet. | 07.12.2026 | ✅ geklärt |
 | P-03 | UWB | Antennen-Delays (`TX_ANT_DLY`/`RX_ANT_DLY`) nicht kalibriert; ausgeglichen über `anchor_offsets`. Kalibrierung bei ca. 3 m noch ausstehend. | – | offen |
 | P-04 | UWB | Mit nur 3 Ankern ist NLOS an den vorderen Ankern kaum erkennbar; ein 4. Anker würde helfen (4 Module sind vorhanden). | – | Idee |
 | P-05 | UWB | Tag-Höhe fest 1,70 m angenommen; trägt die Person den Tag anders, entsteht ein Abstandsfehler. | – | bekannt |
@@ -14,5 +14,6 @@ Aus Code und Historie abgeleitet (Stand 15.12.2026). Erledigte Punkte mit Datum 
 | P-08 | Repo | `__pycache__/*.pyc` von `uwb_package` sind eingecheckt (trotz `.gitignore`). | 11.11.2026 | offen |
 | P-09 | Doku | README und `docs/SystemArchitektur.md` beschreiben noch den Pi Pico als Motorsteuerung; umgesetzt ist ros2_control direkt vom Pi. | – | offen |
 | P-10 | Nav2 | Controller noch nicht festgelegt (RPP vs. MPPI, SmacPlanner2D vs. Lattice). | 15.12.2026 | in Arbeit |
+| P-11 | Doku | ~~`docs/Build.md` ist auf dem Stand vom 15.11.2026 und an mehreren Stellen veraltet.~~ **Überarbeitet 17.12.2026** in Commit `6a020da` auf Branch `docs/build-md-aktualisieren` (lokal, noch nicht gepusht/gemergt). | 17.12.2026 | 🔄 wartet auf Merge |
 
 Neues Problem gefunden? Zeile mit nächster Nummer anhängen; wenn es aus einem Test stammt, das Testprotokoll im [Logbuch](Logbuch) verlinken.

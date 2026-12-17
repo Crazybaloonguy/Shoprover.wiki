@@ -5,8 +5,20 @@ Der Antrieb besteht aus zwei Ebenen: der **Firmware** auf dem Hoverboard-Mainboa
 ## 1. Firmware (`hoverboard-firmware-hack-FOC/`)
 
 - Basis: [EFeru/hoverboard-firmware-hack-FOC](https://github.com/EFeru/hoverboard-firmware-hack-FOC), ins Repo übernommen am 02.11.2026 ([`8fd0c91`](https://github.com/Crazybaloonguy/Shoprover/commit/8fd0c91)).
-- Konfiguration: `VARIANT_USART`, Steuerung über USART2 mit 115200 Baud, `FEEDBACK_SERIAL_USART2` (Telemetrie zurück), `FOC_CTRL` im `VLT_MODE`, `I_MOT_MAX = 15` A.
-- Protokoll: Startframe `0xABCD`, `steer` und `speed` je −1000…+1000, XOR-Prüfsumme.
+- Konfiguration (`Inc/config.h`, Stand 07.12.2026):
+  - `VARIANT_USART`, Steuerung über USART2 (Kabel linke Sensorplatine) mit 115200 Baud, `FEEDBACK_SERIAL_USART2` (Telemetrie zurück)
+  - `FOC_CTRL` im **`SPD_MODE`** (Drehzahlregelung; bis 07.12. `VLT_MODE`), `I_MOT_MAX = 15` A, `N_MOT_MAX = 1000` rpm
+  - `SERIAL_TIMEOUT = 160` (≈ 0,8 s): bleiben UART-Befehle aus, schaltet die Firmware die Motoren ab (Sicherheitsfunktion für CF4)
+  - `INACTIVITY_TIMEOUT = 0`: automatisches Abschalten nach 8 min Stillstand deaktiviert (seit 07.12.)
+- Protokoll: 8 Byte, Startframe `0xABCD`, `steer` und `speed` je −1000…+1000 (int16), Prüfsumme = `start ^ steer ^ speed` (uint16).
+
+### Änderungen an der Firmware
+
+| Datum | Commit | Änderung |
+|---|---|---|
+| 02.11.2026 | [`8fd0c91`](https://github.com/Crazybaloonguy/Shoprover/commit/8fd0c91) | Firmware übernommen |
+| 09.11.2026 | [`b024bd1`](https://github.com/Crazybaloonguy/Shoprover/commit/b024bd1) | `VARIANT_USART` als Standard in `platformio.ini` |
+| 07.12.2026 | [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) | `VLT_MODE` → `SPD_MODE`; Abschalten nach Inaktivität deaktiviert (`INACTIVITY_TIMEOUT 0`, in `main.c` per `#if` abgesichert). Der UART-Timeout bleibt aktiv. |
 - Flashen: ST-Link V2 über SWD, ggf. vorher Ausleseschutz entsperren (`make unlock`), dann `pio run -e VARIANT_USART -t upload`.
 
 Anleitung Schritt für Schritt: [docs/Build.md, Abschnitt 2](https://github.com/Crazybaloonguy/Shoprover/blob/main/docs/Build.md#2-hoverboard-firmware-foc).
@@ -31,7 +43,7 @@ Das Hauptrepo zeigt immer auf einen bestimmten Commit des Submoduls. Dieser Zeig
 |---|---|---|---|
 | 17.11. | [`ffb3f9c`](https://github.com/Crazybaloonguy/Shoprover/commit/ffb3f9c) … [`871f7b3`](https://github.com/Crazybaloonguy/Shoprover/commit/871f7b3) | → `d1f69df` | Einbindung, Xacro/Launch angepasst |
 | 25.11. | [`b1afa6d`](https://github.com/Crazybaloonguy/Shoprover/commit/b1afa6d) | → `d13a4fa` | `nav2_amcl.yaml` ins Submodul hochgeladen |
-| 07.12. | [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) „removed timeout hoverboard“ | `d13a4fa` → `d1f69df` | Zeiger zeigt danach auf einen **älteren** Submodul-Commit |
+| 07.12. | [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) „removed timeout hoverboard“ | `d13a4fa` → `d1f69df` | Eigentliche Änderung war die Firmware (siehe oben); der Submodul-Zeiger ging dabei vermutlich nebenbei auf einen **älteren** Stand |
 | 08.12. | [`cb87ae0`](https://github.com/Crazybaloonguy/Shoprover/commit/cb87ae0) | `d1f69df` → `11a170a` | „delete unused config's“ |
 | 14.12. | [`a5d1d6e`](https://github.com/Crazybaloonguy/Shoprover/commit/a5d1d6e) | `11a170a` → `25b0478` | Publish-Rate reduziert, joint_state_broadcaster |
 | 14.12. | [`b2aa7bc`](https://github.com/Crazybaloonguy/Shoprover/commit/b2aa7bc) „changed position of anchor behind“ | `25b0478` → `11a170a` | **vermutlich versehentlich zurückgesetzt** (UWB-Commit) – siehe [Bekannte Probleme](Bekannte-Probleme) |

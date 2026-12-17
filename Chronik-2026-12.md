@@ -26,7 +26,7 @@ Legende: 💻 = Commit im Repo · 📓 = Ereignis außerhalb des Repos (Link ins
 ### Mo 07.12.2026
 - 💻 [`d76290a`](https://github.com/Crazybaloonguy/Shoprover/commit/d76290a) Leonard Schell – **Nav-Ziel vor den Tag** statt auf den Tag gelegt (Person ist Hindernis in der Costmap).
 - 💻 [`78df449`](https://github.com/Crazybaloonguy/Shoprover/commit/78df449) mkraft3 – **Neue Karte** `map/semcon`.
-- 💻 [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) Alexej Betz – „removed timeout hoverboard“ (Submodul-Zeiger geändert, siehe [Bekannte Probleme](Bekannte-Probleme) P-02).
+- 💻 [`335c009`](https://github.com/Crazybaloonguy/Shoprover/commit/335c009) Alexej Betz – Firmware: automatisches Abschalten nach Inaktivität deaktiviert, Regelmodus `VLT_MODE` → `SPD_MODE` (*removed timeout hoverboard*). Der UART-Sicherheits-Timeout bleibt aktiv. Siehe [Antrieb](Antrieb-Hoverboard).
 
 ### Di 08.12.2026
 - 💻 [`cb87ae0`](https://github.com/Crazybaloonguy/Shoprover/commit/cb87ae0) mkraft3 – Submodul aktualisiert (ungenutzte Konfigurationen gelöscht).
@@ -58,4 +58,5 @@ Legende: 💻 = Commit im Repo · 📓 = Ereignis außerhalb des Repos (Link ins
 - 💻 [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) mkraft3 – MPPI-Parameter angepasst.
 
 ### Do 17.12.2026
+- 💻 `6a020da` Alexej Betz – `docs/Build.md` auf aktuellen Stand gebracht (Regelmodus, Timeouts, Architekturdiagramm, `install.sh`/`start.sh`, 3 UWB-Anker, Pico-Dateiliste, Checkliste). Branch `docs/build-md-aktualisieren`, **noch nicht gepusht** – Link nach dem Push ergänzen.
 - 📓 Wiki angelegt (Struktur, Technik-Seiten, Chronik bis `bca1d33`) – siehe [Logbuch](Logbuch).
