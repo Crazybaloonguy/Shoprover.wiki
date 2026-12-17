@@ -58,5 +58,5 @@ Legende: 💻 = Commit im Repo · 📓 = Ereignis außerhalb des Repos (Link ins
 - 💻 [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) mkraft3 – MPPI-Parameter angepasst.
 
 ### Do 17.12.2026
-- 💻 `6a020da` Alexej Betz – `docs/Build.md` auf aktuellen Stand gebracht (Regelmodus, Timeouts, Architekturdiagramm, `install.sh`/`start.sh`, 3 UWB-Anker, Pico-Dateiliste, Checkliste). Branch `docs/build-md-aktualisieren`, **noch nicht gepusht** – Link nach dem Push ergänzen.
+- 💻 Alexej Betz – `docs/Build.md` auf aktuellen Stand gebracht (Regelmodus, Timeouts, Architekturdiagramm, `install.sh`/`start.sh`, 3 UWB-Anker, Pico-Dateiliste, Checkliste). **Noch nicht committet** – Commit-Link nach dem Push ergänzen.
 - 📓 Wiki angelegt (Struktur, Technik-Seiten, Chronik bis `bca1d33`) – siehe [Logbuch](Logbuch).

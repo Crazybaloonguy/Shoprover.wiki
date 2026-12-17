@@ -14,6 +14,6 @@ Aus Code und Historie abgeleitet (Stand 15.12.2026). Erledigte Punkte mit Datum 
 | P-08 | Repo | `__pycache__/*.pyc` von `uwb_package` sind eingecheckt (trotz `.gitignore`). | 11.11.2026 | offen |
 | P-09 | Doku | README und `docs/SystemArchitektur.md` beschreiben noch den Pi Pico als Motorsteuerung; umgesetzt ist ros2_control direkt vom Pi. | – | offen |
 | P-10 | Nav2 | Controller noch nicht festgelegt (RPP vs. MPPI, SmacPlanner2D vs. Lattice). | 15.12.2026 | in Arbeit |
-| P-11 | Doku | ~~`docs/Build.md` ist auf dem Stand vom 15.11.2026 und an mehreren Stellen veraltet.~~ **Überarbeitet 17.12.2026** in Commit `6a020da` auf Branch `docs/build-md-aktualisieren` (lokal, noch nicht gepusht/gemergt). | 17.12.2026 | 🔄 wartet auf Merge |
+| P-11 | Doku | ~~`docs/Build.md` ist auf dem Stand vom 15.11.2026 und an mehreren Stellen veraltet.~~ **Überarbeitet 17.12.2026**, liegt als Änderung auf `main`, noch nicht committet/gepusht. | 17.12.2026 | 🔄 wartet auf Commit |
 
 Neues Problem gefunden? Zeile mit nächster Nummer anhängen; wenn es aus einem Test stammt, das Testprotokoll im [Logbuch](Logbuch) verlinken.
