@@ -12,6 +12,7 @@
 | `ros2_ws/src/` | ROS-2-Workspace (siehe unten) |
 | `config/` | Nav2-, SLAM- und Joystick-Parameter → [Navigation](Navigation-Nav2) |
 | `map/` | Karten (`semcon`, `shoprover`) |
+| `3dModels/` | CAD/STL: Rover-Rahmen (`Shoprover/`), UWB-Gehäuse (`UWB/`) → [Hardware](Hardware#3d-modelle-3dmodels) |
 | `install.sh` | Abhängigkeiten installieren, Submodule holen, Workspace bauen |
 | `start.sh` | LiDAR, Hoverboard, Nav2 mit AMCL starten |
 

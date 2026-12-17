@@ -10,6 +10,7 @@ Wichtige technische und organisatorische Entscheidungen, jeweils mit **Warum**. 
 
 | Nr. | Datum | Entscheidung | Status |
 |---|---|---|---|
+| E-09 | 17.12.2026 | Keine Ultraschallsensoren, nur LiDAR für Hindernisse | ✅ entschieden |
 | E-08 | 14.12.2026 | Following Server als Alternative zu `NavigateToPose` (`hybrid`) | ✅ umgesetzt |
 | E-07 | 14.12.2026 | Eigener schlanker Nav2-Launch in einem Container | ✅ umgesetzt |
 | E-06 | 07.12.2026 | Nav2-Ziel 1 m **vor** den Tag legen | ✅ umgesetzt |
@@ -21,6 +22,13 @@ Wichtige technische und organisatorische Entscheidungen, jeweils mit **Warum**. 
 
 ---
 
+
+### E-09 – Keine Ultraschallsensoren
+- **Datum:** bestätigt 17.12.2026 · **Status:** entschieden
+- **Kontext:** Laut Teileliste (31.10.2026) waren 6 Ultraschallsensoren für die toten Winkel hinter den Rädern vorgesehen, die der LiDAR nicht erfasst.
+- **Entscheidung:** Es werden keine Ultraschallsensoren verbaut. Hindernisse erkennt allein der RPLIDAR über die Nav2-Costmaps und den Collision Monitor.
+- **Warum:** *bitte ergänzen*
+- **Folgen:** Tote Winkel direkt am Rover bleiben. Deshalb behält die Recovery in `follow_tag.xml` Hindernisse im 3-m-Quadrat um den Rover. `docs/PartList.md` muss angepasst werden (P-13).
 
 ### E-08 – Following Server als Alternative *(rekonstruiert)*
 - **Datum:** 14.12.2026 · **Status:** umgesetzt (Standard bleibt `navigate`)

@@ -20,10 +20,27 @@
 
 | Größe | Wert | Wo festgelegt |
 |---|---|---|
-| Footprint (Nav2) | 1 m × 0,66 m  | `config/nav2_*.yaml` |
+| Rahmen (gemessen) | 1,00 m × 0,66 m | nachgemessen, bestätigt 17.12.2026 |
+| Footprint (Nav2) | 1,02 m × 0,62 m, plus `footprint_padding` 0,10 m | `config/nav2_*.yaml` – 4 cm schmaler als der Rahmen, siehe [Bekannte Probleme](Bekannte-Probleme) P-12 |
 | Radabstand | 0,63 m (nachmessen!) | `hoverboard_controllers.yaml` im Submodul |
 | Radradius | 0,125 m | `hoverboard_controllers.yaml` |
 | `base_link` | Radachsenmitte, ca. 9 cm über Boden | uwb_package README |
+
+## 3D-Modelle (`3dModels/`)
+
+Seit 17.12.2026 im Repo ([`91a423b`](https://github.com/Crazybaloonguy/Shoprover/commit/91a423b), [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41)):
+
+| Datei | Inhalt |
+|---|---|
+| [`Shoprover/ShoproverRahmenOnly.f3d`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/Shoprover/ShoproverRahmenOnly.f3d) | Rahmen des Rovers (Fusion 360, Quelldatei) |
+| [`Shoprover/ShoproverrahmenSTL.stl`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/Shoprover/ShoproverrahmenSTL.stl) | Rahmen als STL |
+| [`Shoprover/ShopRoverRahmen.png`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/Shoprover/ShopRoverRahmen.png) | Bild des Rahmens |
+| [`UWB/UWB_Shell_Top.stl`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/UWB/UWB_Shell_Top.stl), [`UWB/UWB_Shell_Bottom.stl`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/UWB/UWB_Shell_Bottom.stl) | Gehäuse für die UWB-Module (Ober- und Unterteil, 3D-Druck) |
+| [`UWB/UWBSensor_Reference_Size.stl`](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/UWB/UWBSensor_Reference_Size.stl) | Referenzmodell eines DWM3000EVB zum Einpassen |
+
+![Rahmen des Shoprovers](https://github.com/Crazybaloonguy/Shoprover/blob/main/3dModels/Shoprover/ShopRoverRahmen.png?raw=true)
+
+**Stand 17.12.2026:** Rahmen gebaut, UWB-Gehäuse gedruckt, beides am Rover montiert (bestätigt im [Logbuch](Logbuch)).
 
 ## Verkabelung (Kurzfassung)
 

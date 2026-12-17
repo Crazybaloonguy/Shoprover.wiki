@@ -23,13 +23,13 @@ Neue Seiten in `_Sidebar.md` eintragen (Logbuch-Einträge nicht, die stehen in d
 
 ## Neue Commits nachtragen
 
-**Zuletzt abgeglichen:** [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) (15.12.2026)
+**Zuletzt abgeglichen:** [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) (17.12.2026)
 
 1. Im Code-Repo neue Commits seit dem letzten Abgleich anzeigen:
    ```bash
    cd Shoprover
    git fetch
-   git log --no-merges --date=short --reverse --pretty='%h | %ad | %an | %s' bca1d33..origin/main
+   git log --no-merges --date=short --reverse --pretty='%h | %ad | %an | %s' 94f5b41..origin/main
    ```
    Mit Dateien: zusätzlich `--name-only`.
 2. Für jeden Tag einen Abschnitt `### Wt TT.MM.JJJJ` in der Monatschronik anlegen (neuer Monat → neue Seite `Chronik-JJJJ-MM`, in Chronik-Überblick, Sidebar und Vorgängerseite verlinken).

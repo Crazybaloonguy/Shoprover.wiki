@@ -9,9 +9,9 @@ Die Chronik zeigt, **was wann gemacht wurde**. Sie hat zwei Quellen:
 |---|---:|---|
 | [Oktober 2026](Chronik-2026-10) | 24 | Planung, Doku, Teileliste, LiDAR-Treiber |
 | [November 2026](Chronik-2026-11) | 31 | Treiber für UWB, Hoverboard, ROS-2-Workspace, erste UWB-Position |
-| [Dezember 2026](Chronik-2026-12) | 40 | Integration UWB + Nav2, Karten, Following Server, Controller-Tuning |
+| [Dezember 2026](Chronik-2026-12) | 43 | Integration UWB + Nav2, Karten, Following Server, Controller-Tuning, 3D-Modelle |
 
-Abgeglichen bis Commit [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) vom 15.12.2026. Wie neue Commits nachgetragen werden: [Wiki-Pflege](Wiki-Pflege).
+Abgeglichen bis Commit [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) vom 17.12.2026. Wie neue Commits nachgetragen werden: [Wiki-Pflege](Wiki-Pflege).
 
 ## Phasen
 
@@ -32,6 +32,8 @@ gantt
     section Integration
     UWB → Nav2, Karten, follow_tag.xml          :done, p4, 2026-12-02, 2026-12-08
     Filter, Following Server, Nav2-Tuning       :active, p5, 2026-12-13, 2026-12-15
+    section Mechanik & Doku
+    Build.md, 3D-Modelle                        :done, p6, 2026-12-17, 1d
 ```
 
 ## Meilensteine im Code
@@ -52,6 +54,7 @@ gantt
 | 07.12.2026 | Karte `semcon` | [`78df449`](https://github.com/Crazybaloonguy/Shoprover/commit/78df449) |
 | 14.12.2026 | Following Server, eigener Nav2-Launch | [`30585a5`](https://github.com/Crazybaloonguy/Shoprover/commit/30585a5), [`c4f9d8c`](https://github.com/Crazybaloonguy/Shoprover/commit/c4f9d8c) |
 | 15.12.2026 | Versuche mit MPPI / SmacPlannerLattice | [`c805d83`](https://github.com/Crazybaloonguy/Shoprover/commit/c805d83), [`ef33c7f`](https://github.com/Crazybaloonguy/Shoprover/commit/ef33c7f) |
+| 17.12.2026 | Build-Anleitung aktualisiert, 3D-Modelle (Rahmen, UWB-Gehäuse) | [`f1c1c77`](https://github.com/Crazybaloonguy/Shoprover/commit/f1c1c77), [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) |
 
 ## Beiträge
 
@@ -59,4 +62,4 @@ gantt
 |---|---:|
 | Marcel Kraft (`mkraft3`) | 49 |
 | Leonard Schell (`lschell-tech`) | 38 |
-| Alexej Betz | 8 |
+| Alexej Betz | 11 |

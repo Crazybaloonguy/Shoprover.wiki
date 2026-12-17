@@ -1,1 +1,1 @@
-Shoprover · Code: [Crazybaloonguy/Shoprover](https://github.com/Crazybaloonguy/Shoprover) · Wiki abgeglichen bis [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) (15.12.2026) · [Wiki-Pflege](Wiki-Pflege)
+Shoprover · Code: [Crazybaloonguy/Shoprover](https://github.com/Crazybaloonguy/Shoprover) · Wiki abgeglichen bis [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) (17.12.2026) · [Wiki-Pflege](Wiki-Pflege)

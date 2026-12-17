@@ -2,7 +2,7 @@
 
 [← November 2026](Chronik-2026-11) · [Chronik-Überblick](Chronik)
 
-**Phase:** Integration von UWB-Verfolgung und Nav2, Karten, Tuning. 40 Commits (Stand 15.12.).
+**Phase:** Integration von UWB-Verfolgung und Nav2, Karten, Tuning. 43 Commits (Stand 17.12.).
 
 Legende: 💻 = Commit im Repo · 📓 = Ereignis außerhalb des Repos (Link ins [Logbuch](Logbuch))
 
@@ -58,5 +58,9 @@ Legende: 💻 = Commit im Repo · 📓 = Ereignis außerhalb des Repos (Link ins
 - 💻 [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) mkraft3 – MPPI-Parameter angepasst.
 
 ### Do 17.12.2026
-- 💻 Alexej Betz – `docs/Build.md` auf aktuellen Stand gebracht (Regelmodus, Timeouts, Architekturdiagramm, `install.sh`/`start.sh`, 3 UWB-Anker, Pico-Dateiliste, Checkliste). **Noch nicht committet** – Commit-Link nach dem Push ergänzen.
 - 📓 Wiki angelegt (Struktur, Technik-Seiten, Chronik bis `bca1d33`) – siehe [Logbuch](Logbuch).
+- 📓 Bestätigt: Rahmen und UWB-Gehäuse gebaut und montiert, Rahmen 1,00 m × 0,66 m – siehe [Logbuch](Logbuch).
+- 📓 Entscheidung: keine Ultraschallsensoren – siehe [E-09](Entscheidungen).
+- 💻 [`f1c1c77`](https://github.com/Crazybaloonguy/Shoprover/commit/f1c1c77) Alexej Betz – `docs/Build.md` auf aktuellen Stand gebracht (Regelmodus `SPD_MODE`, Timeouts, Architekturdiagramm, `install.sh`/`start.sh`, 3 UWB-Anker, Pico-Dateiliste, Checkliste, Troubleshooting).
+- 💻 [`91a423b`](https://github.com/Crazybaloonguy/Shoprover/commit/91a423b) Alexej Betz – **3D-Modelle** des UWB-Sensorgehäuses (Ober- und Unterteil) und Referenzmodell des UWB-Sensors.
+- 💻 [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) Alexej Betz – **3D-Modell des Rover-Rahmens** (Fusion 360, STL, Bild); UWB-Modelle nach `3dModels/UWB/` verschoben.

@@ -29,7 +29,7 @@ Wo und unter welchen Bedingungen eine Karte aufgenommen wurde, gehört ins [Logb
 | `old/*.yaml` | – | – | ältere Stände, am 15.12. nach `old/` verschoben |
 | `ps4.config.yaml`, `xbox.config.yaml` | – | – | Joystick-Belegung (teleop) |
 
-Alle Dateien nutzen den Footprint 1,02 m × 0,62 m und `controller_frequency` 10 Hz.
+Alle Dateien nutzen den Footprint 1,02 m × 0,62 m (+ 0,10 m Padding) und `controller_frequency` 10 Hz. Der gemessene Rahmen ist 1,00 m × 0,66 m, also 4 cm breiter als der Footprint (P-12 in [Bekannte Probleme](Bekannte-Probleme)).
 
 ## Verlauf
 

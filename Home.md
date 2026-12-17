@@ -2,7 +2,7 @@
 
 Der **Shoprover** ist ein autonomer Einkaufsroboter, der einer Person mit einem UWB-Tag folgt, ihre Einkäufe transportiert und dabei Hindernissen per LiDAR ausweicht. Ziel ist, das Einkaufen für Menschen mit Behinderung oder eingeschränkter Mobilität einfacher zu machen.
 
-Code: [Crazybaloonguy/Shoprover](https://github.com/Crazybaloonguy/Shoprover) · Stand des Wikis: abgeglichen bis Commit [`bca1d33`](https://github.com/Crazybaloonguy/Shoprover/commit/bca1d33) (15.12.2026)
+Code: [Crazybaloonguy/Shoprover](https://github.com/Crazybaloonguy/Shoprover) · Stand des Wikis: abgeglichen bis Commit [`94f5b41`](https://github.com/Crazybaloonguy/Shoprover/commit/94f5b41) (17.12.2026)
 
 ---
 

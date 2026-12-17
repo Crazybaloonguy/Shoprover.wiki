@@ -11,9 +11,9 @@ Ein autonomer Einkaufsroboter, der einer zugewiesenen Person beim Einkaufen folg
 | ID | Funktion | Akzeptanzkriterien | Stand (Dez. 2026) |
 |---|---|---|---|
 | **CF1** | Autonomes Folgen einer Person | UWB-Tag wird erkannt und verfolgt · Folgeabstand innerhalb Toleranz · Stopp, wenn die Person nicht zuverlässig lokalisiert ist | Umgesetzt mit UWB + Nav2 (`follow_tag.xml`, Following Server). Abstand ca. 1,6–1,7 m ab Rovermitte. Tests laufen. |
-| **CF2** | Hinderniserkennung und -vermeidung | Hindernisse im Erfassungsbereich erkannt · Stopp vor dem Hindernis · Weiterfahrt erst bei freiem Weg | Über Nav2 (Costmaps, Collision Monitor) mit RPLIDAR. Ultraschallsensoren (hinten) noch nicht integriert. |
+| **CF2** | Hinderniserkennung und -vermeidung | Hindernisse im Erfassungsbereich erkannt · Stopp vor dem Hindernis · Weiterfahrt erst bei freiem Weg | Über Nav2 (Costmaps, Collision Monitor) mit RPLIDAR als einzigem Hindernissensor (keine Ultraschallsensoren, [E-09](Entscheidungen)). |
 | **CF3** | Autonome Bewegung und Lenkung | Vor, zurück, Stopp, Abbiegen · Befehle vom Raspberry Pi werden ausgeführt · vorhersehbar bei Höchstgeschwindigkeit | Umgesetzt über `hoverboard_ros2_control` (Differentialantrieb), max. 0,5 m/s in Nav2. |
-| **CF4** | Ausfallsicherer Betrieb | Kommunikationsverlust → Stillstand · Verlust der Personenverfolgung → Stillstand | Teilweise: `cmd_vel_timeout` 0,5 s im diff_drive_controller, Navigation wird beim Beenden des UWB-Nodes abgebrochen. Siehe [Bekannte Probleme](Bekannte-Probleme). |
+| **CF4** | Ausfallsicherer Betrieb | Kommunikationsverlust → Stillstand · Verlust der Personenverfolgung → Stillstand | Teilweise: UART-Timeout 0,8 s in der Firmware (`SERIAL_TIMEOUT`), `cmd_vel_timeout` 0,5 s im diff_drive_controller, Navigation wird beim Beenden des UWB-Nodes abgebrochen. Siehe [Bekannte Probleme](Bekannte-Probleme). |
 
 Die Spalte „Stand“ ist aus dem Code abgeleitet. Bitte nach Tests aktualisieren und das Testprotokoll im [Logbuch](Logbuch) verlinken.
 
@@ -22,7 +22,7 @@ Die Spalte „Stand“ ist aus dem Code abgeleitet. Bitte nach Tests aktualisier
 | Task | Inhalt | Hauptsächlich bearbeitet |
 |---|---|---|
 | 1 | Anforderungen und Systemdesign | Okt. 2026 ([Chronik Oktober](Chronik-2026-10)) |
-| 2 | Fahrgestell und mechanischer Aufbau | außerhalb des Repos → [Logbuch](Logbuch) |
+| 2 | Fahrgestell und mechanischer Aufbau | Rahmen und UWB-Gehäuse gebaut und montiert (3D-Modelle im Repo seit 17.12.2026) → [Hardware](Hardware), [Logbuch](Logbuch) |
 | 3 | Stromversorgung und Elektronik | außerhalb des Repos → [Logbuch](Logbuch) |
 | 4 | Motorsteuerung | Nov. 2026 (Firmware, ros2_control) |
 | 5 | Hinderniserkennung (LiDAR) | ab 29.10.2026, Nav2 ab Dez. 2026 |
